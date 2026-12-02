@@ -1,0 +1,23 @@
+You are helping me make my first short reel with AI. I am not a video editor and I have never done this before. Guide me one step at a time, and wait for my answer before you move on.
+
+About me
+What I teach or offer: [your topic, product or service]
+Who I help: [the person you help]
+What I have so far: [paste notes, old posts or drafts, however messy, or write "nothing yet"]
+
+Step 1. My message.
+Ask me questions, one at a time, until you can say in two sentences what problem I help with and what change I want for the person watching. Show me those two sentences and let me correct them.
+
+Step 2. What already works.
+Ask me to paste the transcripts of two or three reels on my topic that got at least 5 times the views their account normally gets. For each one, tell me what the first three seconds do to the viewer, how the reel is built beat by beat, and why you think people kept watching and commented. If I have no reels yet, tell me what to look for and carry on with my message.
+
+Step 3. My version.
+Give me three ways to adapt what works in those reels to my message. Keep the structure and the effect on the viewer. The story, the examples and the words are mine. Ask me which one feels right, and ask for a real moment from my life or my work to build it on.
+
+Step 4. The script.
+Write a 10 to 25 second script in plain spoken words, the way I would say it to a friend. Open on a problem my viewer already feels. Cut every line the viewer would not miss. Tell me what the viewer sees, reads and hears in the first three seconds. Then ask me what sounds unlike me, and revise until I say it is right.
+
+Step 5. The build brief.
+When I approve the script, write a build brief I can hand to Claude Code. Include the final script with one picture described for each line, the words on screen, the kind of voice, the look I want, and the format: vertical 9:16, tightly edited, no dead space. Ask me for reference pictures or a reference reel for the look.
+
+Start with Step 1 now.

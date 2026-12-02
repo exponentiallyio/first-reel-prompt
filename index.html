@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>A first prompt to paste into Claude</title>
+<meta name="description" content="The first prompt from Ethan Tan's reel guide, ready to copy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Caveat:wght@600&display=swap">
+<style>
+:root { color-scheme: light; --paper:#F5F7F2; --card:#FFFFFF; --ink:#1A1F1B; --muted:#59635B; --line:#D9DED5; --green:#2C5E43; --green-soft:#E3EEE5; --mark:#FAE588;
+  --display:"Bricolage Grotesque","Avenir Next","Segoe UI",sans-serif; --body:"Source Serif 4","Iowan Old Style",Georgia,serif; --hand:"Caveat","Bradley Hand",cursive; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 18px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+main { max-width: 640px; margin: 0 auto; padding: 24px max(16px, env(safe-area-inset-right)) 120px max(16px, env(safe-area-inset-left)); }
+.from { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+.from img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; }
+.name { font-family: var(--display); font-weight: 700; font-size: 1.02rem; line-height: 1.2; }
+.handle { font-family: var(--display); font-weight: 500; font-size: 0.86rem; color: var(--muted); }
+.num { display: inline-block; background: var(--green); color: #fff; border-radius: 8px; padding: 4px 12px 3px; font-family: var(--display); font-weight: 700; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 12px; }
+h1 { font-family: var(--display); font-weight: 700; font-size: clamp(2rem, 8.6vw, 2.9rem); line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 14px; text-wrap: balance; }
+.lead { margin: 0 0 22px; }
+.how { list-style: none; margin: 0 0 24px; padding: 0; display: grid; gap: 8px; }
+.how li { display: grid; grid-template-columns: 30px 1fr; gap: 12px; align-items: start; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font-family: var(--display); font-weight: 500; font-size: 0.98rem; line-height: 1.35; }
+.how li::before { content: attr(data-n); display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--green); color: #fff; font-weight: 700; font-size: 0.85rem; }
+.how b { font-weight: 700; }
+.how mark, pre mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 3px; }
+button, .btn { font-family: var(--display); font-weight: 700; font-size: 1.08rem; line-height: 1.2; border: 0; border-radius: 14px; padding: 16px 20px; min-height: 56px; width: 100%; cursor: pointer; text-align: center; text-decoration: none; display: block; -webkit-tap-highlight-color: transparent; }
+#copy { background: var(--green); color: #fff; box-shadow: 0 2px 0 #1d4230; }
+#copy:active { transform: translateY(1px); box-shadow: none; }
+#copy.done { background: var(--green-soft); color: var(--green); box-shadow: none; }
+.btn.claude { background: var(--card); color: var(--green); border: 1.5px solid var(--green); margin-top: 10px; display: none; }
+.btn.claude.show { display: block; }
+.status { font-family: var(--display); font-weight: 500; font-size: 0.92rem; color: var(--muted); min-height: 1.4em; margin: 10px 2px 18px; }
+pre { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 16px; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.8rem; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; -webkit-user-select: text; user-select: text; }
+pre b { color: var(--green); }
+.sticky { position: fixed; left: 0; right: 0; bottom: 0; padding: 10px max(16px, env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); background: linear-gradient(to top, var(--paper) 72%, transparent); }
+.sticky .in { max-width: 640px; margin: 0 auto; }
+.foot { margin-top: 28px; padding-top: 18px; border-top: 1.5px solid var(--line); }
+.ask { font-family: var(--display); font-weight: 700; font-size: 1.2rem; line-height: 1.25; margin: 0 0 10px; text-wrap: balance; }
+.sign { display: flex; align-items: center; gap: 12px; }
+.sign img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+.sign span { font-family: var(--hand); font-size: 1.9rem; color: var(--green); line-height: 1; }
+</style>
+</head>
+<body>
+<main>
+  <div class="from">
+    <img src="ethan.jpg" alt="Ethan Tan">
+    <div><div class="name">Ethan Tan</div><div class="handle">@ethan.tanx</div></div>
+  </div>
+
+  <div class="num">Your first prompt</div>
+  <h1>A first prompt to paste into Claude</h1>
+  <p class="lead">Claude will ask you questions, study the reels you bring, and write the script with you. It ends with a build brief you can hand to Claude Code.</p>
+
+  <ol class="how">
+    <li data-n="1"><span><b>Copy the prompt</b> with the green button.</span></li>
+    <li data-n="2"><span><b>Paste it into Claude</b> and fill in the <mark>three brackets</mark>.</span></li>
+    <li data-n="3"><span><b>Answer one question at a time.</b> Claude guides you from there.</span></li>
+  </ol>
+
+  <pre id="prompt" aria-label="The prompt"></pre>
+
+  <div class="foot">
+    <p class="ask">If you want more detail on any step, reply DETAILS to my message on Instagram.</p>
+    <div class="sign"><img src="ethan.jpg" alt=""><span>Ethan</span></div>
+  </div>
+</main>
+
+<div class="sticky"><div class="in">
+  <button id="copy" type="button">Copy the prompt</button>
+  <a class="btn claude" id="open" href="https://claude.ai/new" target="_blank" rel="noopener">Open Claude</a>
+</div></div>
+
+<script>
+const PROMPT = "You are helping me make my first short reel with AI. I am not a video editor and I have never done this before. Guide me one step at a time, and wait for my answer before you move on.\n\nAbout me\nWhat I teach or offer: [your topic, product or service]\nWho I help: [the person you help]\nWhat I have so far: [paste notes, old posts or drafts, however messy, or write \"nothing yet\"]\n\nStep 1. My message.\nAsk me questions, one at a time, until you can say in two sentences what problem I help with and what change I want for the person watching. Show me those two sentences and let me correct them.\n\nStep 2. What already works.\nAsk me to paste the transcripts of two or three reels on my topic that got at least 5 times the views their account normally gets. For each one, tell me what the first three seconds do to the viewer, how the reel is built beat by beat, and why you think people kept watching and commented. If I have no reels yet, tell me what to look for and carry on with my message.\n\nStep 3. My version.\nGive me three ways to adapt what works in those reels to my message. Keep the structure and the effect on the viewer. The story, the examples and the words are mine. Ask me which one feels right, and ask for a real moment from my life or my work to build it on.\n\nStep 4. The script.\nWrite a 10 to 25 second script in plain spoken words, the way I would say it to a friend. Open on a problem my viewer already feels. Cut every line the viewer would not miss. Tell me what the viewer sees, reads and hears in the first three seconds. Then ask me what sounds unlike me, and revise until I say it is right.\n\nStep 5. The build brief.\nWhen I approve the script, write a build brief I can hand to Claude Code. Include the final script with one picture described for each line, the words on screen, the kind of voice, the look I want, and the format: vertical 9:16, tightly edited, no dead space. Ask me for reference pictures or a reference reel for the look.\n\nStart with Step 1 now.";
+const pre = document.getElementById('prompt');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+pre.innerHTML = esc(PROMPT)
+  .replace(/\[[^\]]+\]/g, m => '<mark>' + m + '</mark>')
+  .replace(/^(About me|Step \d\. [^\n]+)$/gm, '<b>$1</b>');
+const btn = document.getElementById('copy'), open = document.getElementById('open');
+async function copyPrompt() {
+  let ok = false;
+  try { await navigator.clipboard.writeText(PROMPT); ok = true; } catch (e) {}
+  if (!ok) {
+    const ta = document.createElement('textarea'); ta.value = PROMPT; ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed'; ta.style.top = '0'; ta.style.opacity = '0'; document.body.appendChild(ta);
+    ta.select(); ta.setSelectionRange(0, PROMPT.length);
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    ta.remove();
+  }
+  if (ok) { btn.textContent = 'Copied. Now paste it into Claude'; btn.classList.add('done'); open.classList.add('show'); }
+  else {
+    const r = document.createRange(); r.selectNodeContents(pre); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+    btn.textContent = 'Selected. Now tap Copy'; pre.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  }
+}
+btn.addEventListener('click', copyPrompt);
+</script>
+</body>
+</html>
